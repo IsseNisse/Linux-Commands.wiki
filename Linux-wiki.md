@@ -1,6 +1,6 @@
 # Linux wiki
 ## http & https
-http står för Hypertext Transfer Protocol och överför webbsidor till www(World Wide Web). Lägger man till s efter http betyder det att allt på hemsidan är krypterat och säkert. Använder port 80.
+http står för Hypertext Transfer Protocol och överför webbsidor till www(World Wide Web). Lägger man till s efter http betyder det att allt på hemsidan är krypterat och säkert. Använder port 80 och https använder port 443.
 
 ## tcp/ip & ipv4/ipv6
 tcp står för Transmission Control Protocol och gör att http kan överföra information. tcp använder 0-65 535. ip står för Internet Protocol Adress. Alla datorer, servrar, telefoner, hemsidor osv. har en unik ip-adress för att man ska kunna skicka information till rätt plats. ipv4 och ipv6 är olika versioner där ipv4 är version 4 den som blev störst på internet och ipv6 är version 6 som är en förbättrad version av ipv4. 
